@@ -2,10 +2,14 @@
 <html lang="es">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover" />
     <meta name="theme-color" content="#0E3B2E" />
     <link rel="icon" type="image/png" href="img/pixi-192.png" />
     <link rel="apple-touch-icon" href="img/pixi-180.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="pixi" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -14,9 +18,9 @@
       // Pone el modo antes de pintar, para que el oscuro no parpadee en blanco.
       try { var t = localStorage.getItem('aey-theme') || 'auto'; document.documentElement.dataset.theme = t === 'auto' ? (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') : t } catch (e) {}
     </script>
-    <script type="module" crossorigin src="./assets/index-DNvQTK0_.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-FAz-HxTw.css">
-  <link rel="manifest" href="./manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="./registerSW.js"></script></head>
+    <script type="module" crossorigin src="./assets/index-11uEcY4K.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CVmE1EZW.css">
+  <link rel="manifest" href="./manifest.webmanifest"></head>
   <body>
     <div id="app"></div>
   </body>
